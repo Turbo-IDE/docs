@@ -11,7 +11,7 @@ Turbo-IDE là phần mềm miễn phí và mã nguồn mở. Không có gì ph�
 
 Mở [editor.turboshare.org.uk](https://editor.turboshare.org.uk/) trong bất kỳ trình duyệt hiện đại nào. Trình biên tập sẽ tải và bạn có thể bắt đầu làm dự án ngay. Không cần tài khoản để tạo mới, chỉnh sửa, lưu về máy, hoặc mở tệp `.sb3`.
 
-Hãy đăng nhập bằng **tài khoản Rotur** khi bạn muốn:
+Hãy đăng nhập bằng **tài khoản TurboShare** khi bạn muốn:
 
 - xuất bản dự án lên cộng đồng Turbo-IDE,
 - theo dõi mọi người, bình luận, và hiện diện trên trang cá nhân,

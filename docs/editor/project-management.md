@@ -26,11 +26,11 @@ The first **Save to Turbo-IDE** creates the starting version without asking for 
 
 ### Save to Turbo-IDE
 
-When you are signed in with a [Rotur account](/getting-started/introduction), the File menu shows **Save to Turbo-IDE** (and **Save now** / `Ctrl+S` saves to your account once the project lives there). This uploads the project to your account so you can reach it from any device through the community site.
+When you are signed in with a [TurboShare account](/getting-started/introduction), the File menu shows **Save to Turbo-IDE** (and **Save now** / `Ctrl+S` saves to your account once the project lives there). This uploads the project to your account so you can reach it from any device through the community site.
 
 - Uploading is **not** publishing. A saved project stays private to you until you share it.
 - Turbo-IDE uploads assets efficiently, sending only costumes and sounds it does not already have, so re-saving a project is fast.
-- If you add repository URLs under **Version history, Connections**, Turbo-IDE syncs them after it saves its own copy. RoturGit URLs use your Rotur sign-in automatically.
+- If you add repository URLs under **Version history, Connections**, Turbo-IDE syncs them after it saves its own copy. RoturGit URLs use your TurboShare sign-in automatically.
 
 To make a copy that saves independently, use **File, Save as a copy** (`Ctrl+Shift+S`).
 

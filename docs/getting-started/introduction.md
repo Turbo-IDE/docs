@@ -5,7 +5,7 @@ sidebar_position: 1
 
 # Introduction
 
-Turbo-IDE is a modification of Scratch, built on top of TurboWarp, made by Mistium. If you have used Scratch, Turbo-IDE will feel familiar: the same blocks, sprites, costumes, and stage. On top of that base it adds performance, customization, developer tooling, and a community platform.
+Turbo-IDE is a modification of Scratch, built on top of TurboWarp. If you have used Scratch, Turbo-IDE will feel familiar: the same blocks, sprites, costumes, and stage. On top of that base it adds performance, customization, developer tooling, and a community platform.
 
 The editor and the community site are one application. You can open the editor at [editor.turboshare.org.uk](https://editor.turboshare.org.uk/) and start building immediately, with no account and nothing to install.
 
@@ -19,9 +19,13 @@ The editor and the community site are one application. You can open the editor a
 - **Restore points** and autosave so you do not lose work. See [Restore points](/editor/restore-points).
 - **Git version control** and **live collaboration** for working on projects over time and with other people. See [Git](/editor/git) and [Collaboration](/editor/collaboration).
 - A **packager** that turns a project into a standalone app or web page. See the [Packager](/packager/overview).
-- A **community platform** with accounts, where you publish projects, follow people, and comment. Accounts are handled through Rotur; see [Migrating from TurboWarp](/getting-started/migrating-from-turbowarp) for how the community side fits together.
+- A **community platform** with accounts, where you publish projects, follow people, and comment. Accounts are handled through TurboShare; see [Migrating from TurboWarp](/getting-started/migrating-from-turbowarp) for how the community side fits together.
 - **Spaces and challenges** for collecting projects, running events, and organizing personal collections. See [Discovery and spaces](/community/discovery-and-spaces).
 - **Releases, draft previews, tracked feedback, and player diagnostics** for maintaining published projects. See [Releases, previews, and feedback](/community/releases-and-feedback).
+
+## Working together
+
+Live collaboration lets several people edit the same project at the same time. Everyone works in their own editor, and changes to blocks, sprites, costumes, and sounds sync between all of you, with live cursors showing who is working where. Open **Live Collaboration** from the editor's menu to create or join a room, then share its link to invite others. See [Live collaboration](/editor/collaboration) for the full guide, including friend invites and host controls.
 
 ## Who this is for
 

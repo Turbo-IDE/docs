@@ -48,7 +48,7 @@ Menu **Mode** chỉ xuất hiện trong trạng thái cá tháng Tư thỉnh tho
 - **Debugger** và **Variable Manager** xuất hiện khi các công cụ đó khả dụng, mở [trình gỡ lỗi](/editor/debugger) và [trình quản lý biến](/editor/variable-manager).
 - **Add Extension** (`Ctrl+.`) mở [thư viện tiện ích mở rộng](/extensions/overview) để thêm hoặc nhập một tiện ích.
 - **Manage Extensions** (`Ctrl+Alt+E`) liệt kê các tiện ích đã nạp trong dự án.
-- **Asset Store** mở kho tài nguyên TurboShare. Bạn có thể duyệt hình ảnh và âm thanh rồi thêm vào nhân vật hoặc sân khấu đang chọn.
+- **Asset Marketplace** (hiển thị là Asset Store trong menu) mở kho tài nguyên TurboShare. Bạn có thể duyệt hình ảnh và âm thanh rồi thêm vào nhân vật hoặc sân khấu đang chọn.
 
 ## Bookmarks
 
@@ -67,7 +67,7 @@ Vùng tài khoản ở bên phải thanh menu hiển thị:
 - **Trạng thái lưu**, cho biết dự án có thay đổi chưa lưu hay không.
 - Chỉ báo hiện diện của **cộng tác trực tuyến** khi một phiên đang hoạt động.
 - Điều hướng tới phần còn lại của trang Turbo-IDE.
-- **Tài khoản Rotur** của bạn, hoặc lời nhắc đăng nhập. Đăng nhập sẽ bật Save to Turbo-IDE, chia sẻ và đồng bộ đám mây cho cài đặt của bạn.
+- **Tài khoản TurboShare** của bạn, hoặc lời nhắc đăng nhập. Đăng nhập sẽ bật Save to Turbo-IDE, chia sẻ và đồng bộ đám mây cho cài đặt của bạn.
 
 Ô **tiêu đề dự án** nằm ở giữa khi bạn sở hữu dự án. Trên các trang dự án, bạn cũng có thể thấy bộ đếm lượt xem, nút **Share**, nút **Remix**, và nút **See community**, tuỳ thuộc vào dự án và việc bạn có đăng nhập hay không. Liên kết **Feedback** luôn có sẵn.
 

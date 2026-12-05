@@ -48,7 +48,7 @@ A **Mode** menu appears only during the editor's occasional April Fools state. I
 - **Debugger** and **Variable Manager** appear when those tools are available, opening the [debugger](/editor/debugger) and [variable manager](/editor/variable-manager).
 - **Add Extension** (`Ctrl+.`) opens the [extension library](/extensions/overview) to add or import an extension.
 - **Manage Extensions** (`Ctrl+Alt+E`) lists the extensions already loaded in the project.
-- **Asset Store** opens the TurboShare asset catalog. Browse images and sounds and add them to the currently selected sprite or stage.
+- **Asset Marketplace** (shown as Asset Store in the menu) opens the TurboShare asset catalog. Browse images and sounds and add them to the currently selected sprite or stage.
 
 ## Bookmarks
 
@@ -67,7 +67,7 @@ The account area on the right of the menu bar shows:
 - **Save status**, which reflects whether the project has unsaved changes.
 - A **live collaboration** presence indicator when a session is active.
 - Navigation to the rest of the Turbo-IDE site.
-- Your **Rotur account**, or a sign-in prompt. Signing in enables Save to Turbo-IDE, sharing, and cloud sync of your settings.
+- Your **TurboShare account**, or a sign-in prompt. Signing in enables Save to Turbo-IDE, sharing, and cloud sync of your settings.
 
 A **project title** field sits in the middle when you own the project. On project pages you may also see a view counter, a **Share** button, a **Remix** button, and a **See community** button, depending on the project and whether you are signed in. A **Feedback** link is always available.
 

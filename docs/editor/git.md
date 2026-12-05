@@ -29,7 +29,7 @@ If the merge has conflicts, Turbo-IDE lists each conflicting file and asks you t
 
 Paste a repository URL under **Connections**. Turbo-IDE gives it an internal name and syncs the current branch after every successful Save to Turbo-IDE. Turbo-IDE saves its own copy first, so a connection failure cannot lose the Turbo-IDE version.
 
-RoturGit is optional. A RoturGit URL uses your Rotur sign-in automatically. Other services can use the token or password stored in the Connections page. RoturGit can also supply issues and hosted pull requests, but Turbo-IDE does not require it for local branches, `.mwp` history, remixes, or Turbo-IDE pull requests.
+RoturGit is optional. A RoturGit URL uses your TurboShare sign-in automatically. Other services can use the token or password stored in the Connections page. RoturGit can also supply issues and hosted pull requests, but Turbo-IDE does not require it for local branches, `.mwp` history, remixes, or Turbo-IDE pull requests.
 
 ## See also
 

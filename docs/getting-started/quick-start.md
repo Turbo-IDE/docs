@@ -38,7 +38,7 @@ If the sprite walks off the edge, add an `if on edge, bounce` block from **Motio
 
 - **File then Save to your computer** downloads a `.sb3` file. This works with no account, and the file also opens in Scratch and TurboWarp.
 - **File then Load from your computer** reopens a `.sb3` later.
-- With a Rotur account, **File then Save to Turbo-IDE** publishes the project to your account and the community. See [Project management](/editor/project-management).
+- With a TurboShare account, **File then Save to Turbo-IDE** publishes the project to your account and the community. See [Project management](/editor/project-management).
 
 Turbo-IDE also keeps [restore points](/editor/restore-points) and autosaves in the background, so a crash or accidental reload does not lose your work.
 

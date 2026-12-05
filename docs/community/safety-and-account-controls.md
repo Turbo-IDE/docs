@@ -3,14 +3,14 @@ title: Safety and account controls
 sidebar_position: 3
 ---
 
-Rotur provides Turbo-IDE accounts and sign-in. Your Rotur username identifies you on Turbo-IDE, but Rotur manages your credentials and account recovery.
+TurboShare provides Turbo-IDE accounts and sign-in. Your TurboShare username identifies you on Turbo-IDE, but TurboShare manages your credentials and account recovery.
 
 ## Mute and block
 
 Open a Turbo-IDE user profile to mute or block that user.
 
-- Muting hides Turbo-IDE notifications from that user. It does not unfollow them on Rotur.
-- Blocking stops Turbo-IDE comments and notifications between both users. It does not change either person's Rotur account.
+- Muting hides Turbo-IDE notifications from that user. It does not unfollow them on TurboShare.
+- Blocking stops Turbo-IDE comments and notifications between both users. It does not change either person's TurboShare account.
 
 You can review and remove blocks or mutes under **Settings**, then **Safety**.
 
@@ -24,4 +24,4 @@ Use the [support page](https://turboshare.org.uk/support) for private account he
 
 Open **Settings**, then **Your data** to download a JSON export or delete the data attached to your Turbo-IDE profile.
 
-Deleting Turbo-IDE data signs you out, deletes your Turbo-IDE projects, and removes Turbo-IDE profile data. Turbo-IDE anonymizes public comments when removing them would break a conversation. This does not delete your Rotur account. Signing in with Rotur again creates a fresh Turbo-IDE profile.
+Deleting Turbo-IDE data signs you out, deletes your Turbo-IDE projects, and removes Turbo-IDE profile data. Turbo-IDE anonymizes public comments when removing them would break a conversation. This does not delete your TurboShare account. Signing in with TurboShare again creates a fresh Turbo-IDE profile.

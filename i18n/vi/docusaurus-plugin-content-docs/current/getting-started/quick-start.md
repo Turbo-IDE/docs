@@ -38,7 +38,7 @@ Nếu sprite đi ra ngoài mép màn hình, hãy thêm khối `if on edge, bounc
 
 - **File rồi Save to your computer** tải về một tệp `.sb3`. Thao tác này không cần tài khoản, và tệp cũng mở được trong Scratch lẫn TurboWarp.
 - **File rồi Load from your computer** mở lại tệp `.sb3` sau này.
-- Với tài khoản Rotur, **File rồi Save to Turbo-IDE** xuất bản dự án lên tài khoản và cộng đồng của bạn. Xem [Quản lý dự án](/editor/project-management).
+- Với tài khoản TurboShare, **File rồi Save to Turbo-IDE** xuất bản dự án lên tài khoản và cộng đồng của bạn. Xem [Quản lý dự án](/editor/project-management).
 
 Turbo-IDE cũng tự động lưu [điểm khôi phục](/editor/restore-points) và các bản tự động lưu nền, nên sự cố hoặc việc tải lại trang lỡ tay sẽ không làm mất công sức của bạn.
 

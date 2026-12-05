@@ -6,9 +6,9 @@ hide_table_of_contents: true
 
 # Turbo-IDE Documentation
 
-[Turbo-IDE](https://turboshare.org.uk/) is a Scratch modification built on TurboWarp, by Mistium. It keeps the Scratch editor you already know and adds a compiler that turns blocks into JavaScript, a large set of addons and themes, a project packager, a debugger, git version control, live collaboration, and a full community platform with accounts.
+[Turbo-IDE](https://turboshare.org.uk/) is a Scratch modification built on TurboWarp. It keeps the Scratch editor you already know and adds a compiler that turns blocks into JavaScript, a large set of addons and themes, a project packager, a debugger, git version control, live collaboration, and a full community platform with accounts.
 
-The editor and the community site ship from one build. You can use Turbo-IDE entirely in the browser at [editor.turboshare.org.uk](https://editor.turboshare.org.uk/), with no account and no install required. Sign in with a Rotur account when you want to publish projects, follow other people, and sync your settings across devices.
+The editor and the community site ship from one build. You can use Turbo-IDE entirely in the browser at [editor.turboshare.org.uk](https://editor.turboshare.org.uk/), with no account and no install required. Sign in with a TurboShare account when you want to publish projects, follow other people, and sync your settings across devices.
 
 ## Start here
 

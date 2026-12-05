@@ -47,6 +47,7 @@ If you want to build an extension rather than just use one, start with [Building
 
 ## See also
 
+- [Extensions Store](/extensions/extension-store)
 - [Custom Extensions](/extensions/custom-extension)
 - [Turbo-IDE Blocks](/extensions/turbo-ide-blocks)
 - [Patching](/extensions/patching)

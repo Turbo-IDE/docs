@@ -47,6 +47,7 @@ Nếu bạn muốn xây dựng một tiện ích mở rộng thay vì chỉ dùn
 
 ## Xem thêm
 
+- [Extensions Store](/extensions/extension-store)
 - [Tiện ích tùy chỉnh](/extensions/custom-extension)
 - [Turbo-IDE Blocks](/extensions/turbo-ide-blocks)
 - [Patching](/extensions/patching)
